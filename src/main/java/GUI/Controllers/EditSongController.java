@@ -15,6 +15,7 @@ import javafx.stage.FileChooser;
 import javafx.stage.Stage;
 
 import java.io.File;
+import javafx.scene.Node;
 
 public class EditSongController {
 
@@ -69,6 +70,8 @@ public class EditSongController {
         listCategory.setValue("Pop");
     }
 
+
+
     @FXML
     private void onBtnChoose(ActionEvent actionEvent) {
         FileChooser fileChooser = new FileChooser();
@@ -105,6 +108,7 @@ public class EditSongController {
     private void onBtnCancel(ActionEvent actionEvent) {
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
         stage.close();
+
     }
 
     @FXML
@@ -135,5 +139,8 @@ public class EditSongController {
             alert.setContentText(e.getMessage());
             alert.showAndWait();
         }
+
+        Stage stage = (Stage) onBtnSave.getScene().getWindow();
+        stage.close();
     }
 }

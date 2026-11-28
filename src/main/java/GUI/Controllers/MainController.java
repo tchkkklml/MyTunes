@@ -80,14 +80,14 @@ public class MainController {
     }
 
     private void openWindow(String fxmlFile, String title) throws IOException {
-        FXMLLoader loader = new FXMLLoader(getClass().getResource(fxmlFile));
-        Parent root = loader.load();
-        Stage stage = new Stage();
-        stage.setTitle(title);
-        stage.setScene(new Scene(root));
-        stage.initModality(Modality.APPLICATION_MODAL);
-        stage.showAndWait();
-    }
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(fxmlFile));
+            Parent root = loader.load();
+            Stage stage = new Stage();
+            stage.setTitle(title);
+            stage.setScene(new Scene(root));
+            stage.initModality(Modality.APPLICATION_MODAL);
+            stage.showAndWait();
+        }
 
     // Separate helper for New/Edit Song so we can pass SongManager and selected Song
     private void openSongWindow(Song songToEdit, String title) throws IOException {
@@ -107,6 +107,7 @@ public class MainController {
         // Refresh table immediately after closing the modal window
         loadSongs();
     }
+
 
     public void onClickBtnNext(ActionEvent actionEvent) {
     }
