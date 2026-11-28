@@ -204,12 +204,12 @@
                         </Label>
                      </children>
                   </HBox>
-                  <TableView fx:id="AllSongsList" prefHeight="394.0" prefWidth="345.0" style="-fx-background-color: #EFE9E1;" VBox.vgrow="ALWAYS">
+                  <TableView fx:id="tblAllSongs" prefHeight="394.0" prefWidth="345.0" style="-fx-background-color: #EFE9E1;" VBox.vgrow="ALWAYS">
                      <columns>
-                        <TableColumn prefWidth="75.0" style="-fx-background-color: #BFBAB4;" text="Title" />
-                        <TableColumn prefWidth="108.76858520507812" style="-fx-background-color: #BFBAB4;" text="Artist" />
-                        <TableColumn prefWidth="59.23143005371094" style="-fx-background-color: #BFBAB4;" text="Category" />
-                        <TableColumn prefWidth="59.23143005371094" style="-fx-background-color: #BFBAB4;" text="Time" />
+                        <TableColumn fx:id="colSongTitle" prefWidth="75.0" style="-fx-background-color: #BFBAB4; -fx-font-size: 14;" text="Title" />
+                        <TableColumn fx:id="colSongArtist" prefWidth="108.76858520507812" style="-fx-background-color: #BFBAB4; -fx-font-size: 14;" text="Artist" />
+                        <TableColumn fx:id="colSongCategory" prefWidth="59.23143005371094" style="-fx-background-color: #BFBAB4; -fx-font-size: 14;" text="Category" />
+                        <TableColumn fx:id="colSongTime" prefWidth="59.23143005371094" style="-fx-background-color: #BFBAB4; -fx-font-size: 14;" text="Time" />
                      </columns>
                      <columnResizePolicy>
                         <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
