@@ -1,4 +1,4 @@
-package BLL;
+package GUI.Controllers.BE;
 
 public class Song {
 
