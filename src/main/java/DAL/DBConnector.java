@@ -1,6 +1,7 @@
 package DAL;
 
 import com.microsoft.sqlserver.jdbc.SQLServerDataSource;
+import com.microsoft.sqlserver.jdbc.SQLServerException;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -10,6 +11,8 @@ import java.util.Scanner;
 
 
 public class DBConnector {
+   private static SQLServerDataSource ds = new SQLServerDataSource();
+
     public static void connectDb() throws SQLException {
         String serverName = "";
         String databaseName = "";
@@ -27,7 +30,6 @@ public class DBConnector {
             System.out.println("config.settings Was not found.");
         }
 
-        SQLServerDataSource ds = new SQLServerDataSource();
 
         ds.setServerName(serverName);
         ds.setPortNumber(1433);
@@ -40,5 +42,8 @@ public class DBConnector {
             System.out.println("Connected to " + con.getCatalog());
         }
 
+    }
+    public Connection getConnection() throws SQLServerException {
+        return ds.getConnection();
     }
 }

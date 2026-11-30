@@ -1,6 +1,4 @@
-package BLL;
-
-import BE.Song;
+package GUI.Controllers.BLL.GUI.Controllers.BE;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -9,7 +7,7 @@ public class Playlist {
 
         private int id;
         private String name;
-        private List<BE.Song> songs = new ArrayList<>();
+        private List<Song> songs = new ArrayList<>();
 
         public Playlist(int id, String name) {
             this.id = id;
